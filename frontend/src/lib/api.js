@@ -1,4 +1,5 @@
-export const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const RAW_API_URL = (process.env.NEXT_PUBLIC_API_URL || "https://vyaparflow-api-uqt9.onrender.com").trim();
+export const API_URL = RAW_API_URL.split("]")[0].replace(/\/+$/, "");
 
 export function getToken() {
   if (typeof window === "undefined") return null;
