@@ -1,0 +1,9 @@
+{
+  "name": "VyaparFlow OS — Wholesale ERP & Digital Khata",
+  "short_name": "VyaparFlow",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "description": "AI-Powered Wholesale ERP, GST Billing & Digital Khata"
+}
